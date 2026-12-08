@@ -2,6 +2,8 @@
 
 **Explainable detection of data-quality faults in multi-station water-quality data.**
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Pretz-glitch/ML_page/blob/main/demo/PAGE_Colab_Demo.ipynb)
+
 This project asks a narrow question: when an unsupervised anomaly detector flags a station-day, can its explanation identify the measurement that is actually responsible?
 
 It uses the UCI *Water Quality Prediction* dataset (37 monitoring stations in Georgia, USA; 705 days; 11 concurrent measurements), injects controlled faults with known labels, and compares detectors and local attribution methods on both detection accuracy and explanation faithfulness.
